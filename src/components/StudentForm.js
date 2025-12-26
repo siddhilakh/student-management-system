@@ -60,22 +60,20 @@ function StudentForm() {
       <h3>Student List</h3>
 
       {students.map((student, index) => (
-  <div key={index}>
-    <p>
-      {student.name} | {student.roll} | {student.department}
-      <button
-        style={{ marginLeft: "10px" }}
-        onClick={() => {
-          const updatedStudents = students.filter(
-            (_, i) => i !== index
-          );
-          setStudents(updatedStudents);
-        }}
-      >
-        Delete
-      </button>
-    </p>
-  </div>
+  <div className="student-item" key={index}>
+  <span>
+    {student.name} | {student.roll} | {student.department}
+  </span>
+  <button
+    onClick={() => {
+      const updatedStudents = students.filter((_, i) => i !== index);
+      setStudents(updatedStudents);
+    }}
+  >
+    Delete
+  </button>
+</div>
+
 ))}
 
     </div>

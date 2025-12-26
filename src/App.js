@@ -1,12 +1,11 @@
 import logo from './logo.svg';
-import './App.css';
-
 import Header from "./components/Header";
 import StudentForm from "./components/StudentForm";
+import "./App.css";
 
 function App() {
   return (
-    <div>
+    <div className="container">
       <Header />
       <StudentForm />
     </div>
@@ -14,4 +13,6 @@ function App() {
 }
 
 export default App;
+
+
 
